@@ -19,8 +19,8 @@ HERR = RAIZ / "herramientas"
 DESARROLLO = {"nombre": "Fernando", "apellidos": "Borrás Rocher", "rol": "desarrollo", "orcid": "0000-0002-5519-4573"}
 ORG = "https://github.com/campusia-masterclinicaquirurgica"
 GUIA = "https://www.umh.es/contenido/Estudios/:asi_m_{}/datos_es.html"
-COLORES = {"comun": "#0E6F5D", "ensayos": "#1B5E91", "cirugia": "#A33A2C", "gineco": "#8E3B74",
-           "obstetricia": "#6A4C93", "vision": "#8A5A12", "legal": "#4A5560", "tfm": "#15292B"}
+COLORES = {"comun": "#BD2A34", "ensayos": "#1B5E91", "cirugia": "#2B7157", "gineco": "#8E3B74",
+           "obstetricia": "#6A4C93", "vision": "#8A5A12", "legal": "#4A5560", "tfm": "#1F1B1C"}
 ORDEN = {"responsable": 0, "docente": 1, "colaborador": 2, "externo": 3}
 
 

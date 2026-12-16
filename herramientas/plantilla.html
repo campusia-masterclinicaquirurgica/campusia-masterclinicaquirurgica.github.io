@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#15292B">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1F1B1C">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="CampusIA Clínica y Quirúrgica: una app de aprendizaje interactiva por cada asignatura del Máster Universitario en Investigación Clínica y Quirúrgica de la UMH. En el navegador, de código abierto y citable con DOI.">
 <title>CampusIA Clínica y Quirúrgica · Apps de aprendizaje para el Máster en Investigación Clínica y Quirúrgica</title>
@@ -7,24 +7,24 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 {{CSS}}
-/* ── Paleta Clínica y Quirúrgica: el verde azulado y el gris oscuro de la web del máster ── */
-:root{--tinta:#15292B;--acero:#3A4C4F;--gris:#51615F;--papel:#F4F8F7;--linea:#D5E1DE;--linea-2:#E3ECEA;--verde:#0E6F5D;--verde-osc:#0B5C4D;--verde-claro:#6FE0C6;--brasa:#0E6F5D;--brasa-osc:#0B5C4D;--dev:#1B5E91}
-.hero{background:radial-gradient(620px 320px at 94% 8%,rgba(22,160,134,.55),transparent 70%),radial-gradient(460px 240px at 50% 115%,rgba(22,160,134,.22),transparent 70%),var(--tinta)}
-.hero .lede{color:#E4F0ED}.eyebrow{color:#CBE3DD}.puntos{color:#CBE3DD}
-.lang{border-color:#5E7573}
-.app p.desc,.info p{color:#30403F}
-.buscar:focus-within{box-shadow:0 0 0 3px rgba(22,160,134,.28)}
-.btn.pri:hover{background:#094A3E}
-.chip.ok{background:#DDF1E4;color:#1B5530}.chip.prep{background:#EAF0EF;color:#41504E}.chip.sede{background:#E1F2EE;color:#0B5145}
-.clave{--bg:#F4F8F7;--border:#D5E1DE;--border-strong:#B9CBC7;--text:#15292B;--muted:#51615F;--doc:#0B5C4D}.clave code{background:#E6EFED}
-.peldano:nth-child(2){background:#EAF5F2;border-color:#CFE4DF}.peldano:nth-child(3){background:#CFE9E2;border-color:#AFD6CC}.peldano:nth-child(4){background:var(--doc);border-color:var(--doc)}.peldano:nth-child(4) p,.peldano:nth-child(4) small{color:#E1F2EE}
-.logo-m{flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:#0E6F5D;color:#fff;font:800 15px var(--display)}
+/* ── Paleta Clínica y Quirúrgica: el rojo UMH del avatar de la organización y grises ── */
+:root{--tinta:#1F1B1C;--acero:#4A4345;--gris:#5F5759;--papel:#F8F6F5;--linea:#E3DCDB;--linea-2:#EDE7E6;--verde:#BD2A34;--verde-osc:#A3222B;--verde-claro:#FF9C9F;--brasa:#BD2A34;--brasa-osc:#BD2A34;--dev:#1D6A9C}
+.hero{background:radial-gradient(620px 320px at 94% 8%,rgba(189,42,52,.72),transparent 70%),radial-gradient(460px 240px at 50% 115%,rgba(189,42,52,.28),transparent 70%),var(--tinta)}
+.hero .lede{color:#EFE6E5}.eyebrow{color:#E3D3D3}.puntos{color:#E3D3D3}
+.lang{border-color:#6B5F61}
+.app p.desc,.info p{color:#3D3638}
+.buscar:focus-within{box-shadow:0 0 0 3px rgba(189,42,52,.22)}
+.btn.pri:hover{background:#8F1C25}
+.chip.ok{background:#E2F2E6;color:#1E5B30}.chip.prep{background:#F3EEED;color:#554C4E}.chip.sede{background:#FBE9E9;color:#8A1C25}
+.clave{--bg:#F8F6F5;--border:#E3DCDB;--border-strong:#CFC5C4;--text:#1F1B1C;--muted:#5F5759;--doc:#A3222B}.clave code{background:#F1EBEA}
+.peldano:nth-child(2){background:#FBEFEF;border-color:#F1D9D9}.peldano:nth-child(3){background:#F6DCDD;border-color:#EBC2C4}.peldano:nth-child(4){background:var(--doc);border-color:var(--doc)}.peldano:nth-child(4) p,.peldano:nth-child(4) small{color:#FBE9E9}
+.logo-m{flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:#BD2A34;color:#fff;font:800 15px var(--display)}
 @media(max-width:480px){.logo{font-size:16px;line-height:1.15}}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filtros button{font:600 13.5px var(--texto);border:1.5px solid var(--linea);background:#fff;color:var(--acero);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}.filtros button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
 .grupo{margin:26px 0 12px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.grupo h3{margin:0;font:800 20px var(--display)}.grupo span{color:var(--gris);font-size:14px}
 .btn[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
 .autores li.dev b{color:var(--dev)}.autores summary{cursor:pointer;font-weight:600;color:var(--verde-osc);padding:6px 0}.autores details ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}.autores a{white-space:nowrap}.autores-t{margin:0 0 -6px;font:600 12.5px var(--texto);color:var(--acero)}
-.diseno{margin:34px 0 0;background:#fff;border:1px solid var(--linea-2);border-radius:var(--r);padding:22px 24px;box-shadow:var(--sombra)}.diseno h2{margin:0 0 8px;font:800 22px var(--display)}.diseno ol{margin:10px 0 0;padding-left:1.2em;display:grid;gap:6px;font-size:15px;color:#30403F}.diseno p{margin:8px 0 0;font-size:14.5px;color:#30403F}.diseno a{color:var(--verde-osc)}
+.diseno{margin:34px 0 0;background:#fff;border:1px solid var(--linea-2);border-radius:var(--r);padding:22px 24px;box-shadow:var(--sombra)}.diseno h2{margin:0 0 8px;font:800 22px var(--display)}.diseno ol{margin:10px 0 0;padding-left:1.2em;display:grid;gap:6px;font-size:15px;color:#3D3638}.diseno p{margin:8px 0 0;font-size:14.5px;color:#3D3638}.diseno a{color:var(--verde-osc)}
 .plan{margin:-6px 0 16px;color:var(--gris);font-size:14.5px}.aviso{margin-top:6px}.seg{border-left:5px solid var(--verde);margin-top:14px}
 </style></head>
 <body>
