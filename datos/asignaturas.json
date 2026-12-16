@@ -1,0 +1,21 @@
+[
+  {"codigo": 617, "periodo": "s1", "modulo": "comun", "ects": 7.5, "es": "Metodología de investigación I", "en": "Research methodology I", "pt": "Metodologia de investigação I"},
+  {"codigo": 618, "periodo": "s1", "modulo": "comun", "ects": 7.5, "es": "Documentación científica avanzada, elaboración práctica de un proyecto de investigación", "en": "Advanced scientific documentation. Practical preparation of a research project", "pt": "Documentação científica avançada, elaboração prática de um projeto de investigação"},
+  {"codigo": 935, "periodo": "s1", "modulo": "comun", "ects": 7.5, "es": "Metodología de la investigación II", "en": "Research methodology II", "pt": "Metodologia de investigação II"},
+  {"codigo": 4391, "periodo": "s1", "modulo": "comun", "ects": 7.5, "es": "Aplicación de la evidencia científica a la medicina", "en": "Application of scientific evidence to medicine", "pt": "Aplicação da evidência científica à medicina"},
+  {"codigo": 2664, "periodo": "s2", "modulo": "ensayos", "ects": 3, "es": "Análisis estadístico mediante SPSS aplicado a Ciencias de la Salud", "en": "SPSS statistical analysis applied to health sciences", "pt": "Análise estatística com SPSS aplicada às Ciências da Saúde"},
+  {"codigo": 2666, "periodo": "s2", "modulo": "ensayos", "ects": 3, "es": "Buenas prácticas clínicas", "en": "Good clinical practice", "pt": "Boas práticas clínicas"},
+  {"codigo": 621, "periodo": "s2", "modulo": "cirugia", "ects": 6, "es": "Neoplasias del tracto digestivo", "en": "Digestive tract neoplasms", "pt": "Neoplasias do trato digestivo"},
+  {"codigo": 4392, "periodo": "s2", "modulo": "cirugia", "ects": 6, "es": "Patología del suelo pélvico", "en": "Pathology of the pelvic floor", "pt": "Patologia do pavimento pélvico"},
+  {"codigo": 8273, "periodo": "s2", "modulo": "cirugia", "ects": 6, "es": "Prehabilitación, anestesia y preparación perioperatoria", "en": "Prehabilitation, anesthesia and perioperative preparation", "pt": "Pré-habilitação, anestesia e preparação perioperatória"},
+  {"codigo": 8787, "periodo": "s2", "modulo": "cirugia", "ects": 6, "es": "Neoplasias endocrinas y de la mama", "en": "Endocrine and breast neoplasms", "pt": "Neoplasias endócrinas e da mama"},
+  {"codigo": 8788, "periodo": "s2", "modulo": "cirugia", "ects": 6, "es": "Neoplasias hepatobiliopancreáticas", "en": "Hepatobiliopancreatic neoplasms", "pt": "Neoplasias hepatobiliopancreáticas"},
+  {"codigo": 8275, "periodo": "s2", "modulo": "gineco", "ects": 6, "es": "Investigación en patología ginecológica y mamaria", "en": "Research on gynecological and breast pathology", "pt": "Investigação em patologia ginecológica e mamária"},
+  {"codigo": 8792, "periodo": "s2", "modulo": "obstetricia", "ects": 6, "es": "Investigación sobre los problemas en obstetricia, reproducción humana y contracepción", "en": "Research on issues in obstetrics, human reproduction and contraception", "pt": "Investigação sobre os problemas em obstetrícia, reprodução humana e contraceção"},
+  {"codigo": 8107, "periodo": "s2", "modulo": "vision", "ects": 6, "es": "Oftalmología I", "en": "Ophthalmology I", "pt": "Oftalmologia I"},
+  {"codigo": 8108, "periodo": "s2", "modulo": "vision", "ects": 6, "es": "Oftalmología II", "en": "Ophthalmology II", "pt": "Oftalmologia II"},
+  {"codigo": 623, "periodo": "s2", "modulo": "legal", "ects": 3, "es": "Medicina del trabajo", "en": "Occupational medicine", "pt": "Medicina do trabalho"},
+  {"codigo": 8789, "periodo": "s2", "modulo": "legal", "ects": 3, "es": "Deontología y legislación en la práctica médica", "en": "Ethics and legislation in medical practice", "pt": "Deontologia e legislação na prática médica"},
+  {"codigo": 8790, "periodo": "s2", "modulo": "legal", "ects": 3, "es": "Valoración del daño corporal y de la incapacidad laboral", "en": "Assessment of bodily injury and work disability", "pt": "Avaliação do dano corporal e da incapacidade laboral"},
+  {"codigo": 628, "periodo": "tfm", "modulo": "tfm", "ects": 18, "es": "Trabajo fin de máster", "en": "Final master's project", "pt": "Trabalho final de mestrado"}
+]
