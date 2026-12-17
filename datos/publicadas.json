@@ -1,1 +1,19 @@
-{}
+{
+  "617": {
+    "url": "https://campusia-masterclinicaquirurgica.github.io/umh617/",
+    "repo": "campusia-masterclinicaquirurgica/umh617",
+    "doi": "",
+    "version": "0.9.0",
+    "anio": 2026,
+    "titulo": {
+      "es": "umh617 · Metodología de investigación I",
+      "en": "umh617 · Research methodology I",
+      "pt": "umh617 · Metodologia de investigação I"
+    },
+    "desc": {
+      "es": "Ocho laboratorios sobre un mismo estudio ficticio, práctica de datos con sintaxis de SPSS y Python, editor de protocolo y simulacro de examen.",
+      "en": "Eight labs on one fictional study, data practice with SPSS syntax and Python, a protocol editor and a mock exam.",
+      "pt": "Oito laboratórios sobre um mesmo estudo fictício, prática de dados com sintaxe de SPSS e Python, editor de protocolo e simulacro de exame."
+    }
+  }
+}
