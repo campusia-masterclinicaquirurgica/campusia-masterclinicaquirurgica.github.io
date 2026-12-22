@@ -32,5 +32,22 @@
       "en": "Seven literature-search labs (PICO, MeSH, operators, filters, scientometrics), a search connected to PubMed and the guide’s two reports.",
       "pt": "Sete laboratórios de pesquisa bibliográfica (PICO, MeSH, operadores, filtros, cienciometria), uma pesquisa ligada ao PubMed e os dois relatórios do programa."
     }
+  },
+  "935": {
+    "url": "https://campusia-masterclinicaquirurgica.github.io/umh935/",
+    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh935",
+    "doi": "",
+    "version": "0.9.0",
+    "anio": 2026,
+    "titulo": {
+      "es": "umh935 · Metodología de la investigación II",
+      "en": "umh935 · Research methodology II",
+      "pt": "umh935 · Metodologia da investigação II"
+    },
+    "desc": {
+      "es": "Siete laboratorios (ensayos, impacto, pruebas diagnósticas, tamaño muestral, cuestionarios, validez), un ensayo ficticio para analizar con SPSS y Python, resultados como artículo y simulacro de examen.",
+      "en": "Seven labs (trials, impact, diagnostic tests, sample size, questionnaires, validity), a fictional trial to analyse with SPSS and Python, results written as a paper and a mock exam.",
+      "pt": "Sete laboratórios (ensaios, impacto, provas diagnósticas, tamanho amostral, questionários, validade), um ensaio fictício para analisar com SPSS e Python, resultados como artigo e simulacro de exame."
+    }
   }
 }
