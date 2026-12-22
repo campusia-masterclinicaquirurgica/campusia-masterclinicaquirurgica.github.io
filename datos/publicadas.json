@@ -49,5 +49,22 @@
       "en": "Seven labs (trials, impact, diagnostic tests, sample size, questionnaires, validity), a fictional trial to analyse with SPSS and Python, results written as a paper and a mock exam.",
       "pt": "Sete laboratórios (ensaios, impacto, provas diagnósticas, tamanho amostral, questionários, validade), um ensaio fictício para analisar com SPSS e Python, resultados como artigo e simulacro de exame."
     }
+  },
+  "4391": {
+    "url": "https://campusia-masterclinicaquirurgica.github.io/umh4391/",
+    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh4391",
+    "doi": "",
+    "version": "0.9.0",
+    "anio": 2026,
+    "titulo": {
+      "es": "umh4391 · Aplicación de la evidencia científica a la medicina",
+      "en": "umh4391 · Applying scientific evidence to medicine",
+      "pt": "umh4391 · Aplicação da evidência científica à medicina"
+    },
+    "desc": {
+      "es": "Ocho laboratorios para leer críticamente un ensayo y aplicarlo a un paciente, un espacio para la lectura crítica de la guía (escenario, 11 pasos y CONSORT 2025) y otro para las referencias del gestor bibliográfico.",
+      "en": "Eight labs for critically appraising a trial and applying it to a patient, a space for the guide’s critical appraisal (scenario, 11 steps and CONSORT 2025) and another for reference-manager references.",
+      "pt": "Oito laboratórios para ler criticamente um ensaio e aplicá-lo a um doente, um espaço para a leitura crítica do programa (cenário, 11 passos e CONSORT 2025) e outro para as referências do gestor bibliográfico."
+    }
   }
 }
