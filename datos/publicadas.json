@@ -1,70 +1,138 @@
 {
-  "617": {
-    "url": "https://campusia-masterclinicaquirurgica.github.io/umh617/",
-    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh617",
-    "doi": "",
-    "version": "0.9.0",
-    "anio": 2026,
-    "titulo": {
-      "es": "umh617 · Metodología de investigación I",
-      "en": "umh617 · Research methodology I",
-      "pt": "umh617 · Metodologia de investigação I"
-    },
-    "desc": {
-      "es": "Ocho laboratorios sobre un mismo estudio ficticio, práctica de datos con sintaxis de SPSS y Python, editor de protocolo y simulacro de examen.",
-      "en": "Eight labs on one fictional study, data practice with SPSS syntax and Python, a protocol editor and a mock exam.",
-      "pt": "Oito laboratórios sobre um mesmo estudo fictício, prática de dados com sintaxe de SPSS e Python, editor de protocolo e simulacro de exame."
-    }
+ "617": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh617/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh617",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh617 · Metodología de investigación I",
+   "en": "umh617 · Research methodology I",
+   "pt": "umh617 · Metodologia de investigação I"
   },
-  "618": {
-    "url": "https://campusia-masterclinicaquirurgica.github.io/umh618/",
-    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh618",
-    "doi": "",
-    "version": "0.9.0",
-    "anio": 2026,
-    "titulo": {
-      "es": "umh618 · Documentación científica avanzada",
-      "en": "umh618 · Advanced scientific documentation",
-      "pt": "umh618 · Documentação científica avançada"
-    },
-    "desc": {
-      "es": "Siete laboratorios de búsqueda bibliográfica (PICO, MeSH, operadores, filtros, cienciometría), un buscador conectado a PubMed y los dos informes de la guía.",
-      "en": "Seven literature-search labs (PICO, MeSH, operators, filters, scientometrics), a search connected to PubMed and the guide’s two reports.",
-      "pt": "Sete laboratórios de pesquisa bibliográfica (PICO, MeSH, operadores, filtros, cienciometria), uma pesquisa ligada ao PubMed e os dois relatórios do programa."
-    }
-  },
-  "935": {
-    "url": "https://campusia-masterclinicaquirurgica.github.io/umh935/",
-    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh935",
-    "doi": "",
-    "version": "0.9.0",
-    "anio": 2026,
-    "titulo": {
-      "es": "umh935 · Metodología de la investigación II",
-      "en": "umh935 · Research methodology II",
-      "pt": "umh935 · Metodologia da investigação II"
-    },
-    "desc": {
-      "es": "Siete laboratorios (ensayos, impacto, pruebas diagnósticas, tamaño muestral, cuestionarios, validez), un ensayo ficticio para analizar con SPSS y Python, resultados como artículo y simulacro de examen.",
-      "en": "Seven labs (trials, impact, diagnostic tests, sample size, questionnaires, validity), a fictional trial to analyse with SPSS and Python, results written as a paper and a mock exam.",
-      "pt": "Sete laboratórios (ensaios, impacto, provas diagnósticas, tamanho amostral, questionários, validade), um ensaio fictício para analisar com SPSS e Python, resultados como artigo e simulacro de exame."
-    }
-  },
-  "4391": {
-    "url": "https://campusia-masterclinicaquirurgica.github.io/umh4391/",
-    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh4391",
-    "doi": "",
-    "version": "0.9.1",
-    "anio": 2026,
-    "titulo": {
-      "es": "umh4391 · Aplicación de la evidencia científica a la medicina",
-      "en": "umh4391 · Applying scientific evidence to medicine",
-      "pt": "umh4391 · Aplicação da evidência científica à medicina"
-    },
-    "desc": {
-      "es": "Ocho laboratorios para leer críticamente un ensayo y aplicarlo a un paciente, un espacio para la lectura crítica de la guía (escenario, 11 pasos y CONSORT 2025) y otro para las referencias del gestor bibliográfico.",
-      "en": "Eight labs for critically appraising a trial and applying it to a patient, a space for the guide’s critical appraisal (scenario, 11 steps and CONSORT 2025) and another for reference-manager references.",
-      "pt": "Oito laboratórios para ler criticamente um ensaio e aplicá-lo a um doente, um espaço para a leitura crítica do programa (cenário, 11 passos e CONSORT 2025) e outro para as referências do gestor bibliográfico."
-    }
+  "desc": {
+   "es": "Ocho laboratorios sobre un mismo estudio ficticio, práctica de datos con sintaxis de SPSS y Python, editor de protocolo y simulacro de examen.",
+   "en": "Eight labs on one fictional study, data practice with SPSS syntax and Python, a protocol editor and a mock exam.",
+   "pt": "Oito laboratórios sobre um mesmo estudo fictício, prática de dados com sintaxe de SPSS e Python, editor de protocolo e simulacro de exame."
   }
+ },
+ "618": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh618/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh618",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh618 · Documentación científica avanzada",
+   "en": "umh618 · Advanced scientific documentation",
+   "pt": "umh618 · Documentação científica avançada"
+  },
+  "desc": {
+   "es": "Siete laboratorios de búsqueda bibliográfica (PICO, MeSH, operadores, filtros, cienciometría), un buscador conectado a PubMed y los dos informes de la guía.",
+   "en": "Seven literature-search labs (PICO, MeSH, operators, filters, scientometrics), a search connected to PubMed and the guide’s two reports.",
+   "pt": "Sete laboratórios de pesquisa bibliográfica (PICO, MeSH, operadores, filtros, cienciometria), uma pesquisa ligada ao PubMed e os dois relatórios do programa."
+  }
+ },
+ "935": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh935/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh935",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh935 · Metodología de la investigación II",
+   "en": "umh935 · Research methodology II",
+   "pt": "umh935 · Metodologia da investigação II"
+  },
+  "desc": {
+   "es": "Siete laboratorios (ensayos, impacto, pruebas diagnósticas, tamaño muestral, cuestionarios, validez), un ensayo ficticio para analizar con SPSS y Python, resultados como artículo y simulacro de examen.",
+   "en": "Seven labs (trials, impact, diagnostic tests, sample size, questionnaires, validity), a fictional trial to analyse with SPSS and Python, results written as a paper and a mock exam.",
+   "pt": "Sete laboratórios (ensaios, impacto, provas diagnósticas, tamanho amostral, questionários, validade), um ensaio fictício para analisar com SPSS e Python, resultados como artigo e simulacro de exame."
+  }
+ },
+ "4391": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh4391/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh4391",
+  "doi": "",
+  "version": "0.9.1",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh4391 · Aplicación de la evidencia científica a la medicina",
+   "en": "umh4391 · Applying scientific evidence to medicine",
+   "pt": "umh4391 · Aplicação da evidência científica à medicina"
+  },
+  "desc": {
+   "es": "Ocho laboratorios para leer críticamente un ensayo y aplicarlo a un paciente, un espacio para la lectura crítica de la guía (escenario, 11 pasos y CONSORT 2025) y otro para las referencias del gestor bibliográfico.",
+   "en": "Eight labs for critically appraising a trial and applying it to a patient, a space for the guide’s critical appraisal (scenario, 11 steps and CONSORT 2025) and another for reference-manager references.",
+   "pt": "Oito laboratórios para ler criticamente um ensaio e aplicá-lo a um doente, um espaço para a leitura crítica do programa (cenário, 11 passos e CONSORT 2025) e outro para as referências do gestor bibliográfico."
+  }
+ },
+ "621": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh621/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh621",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh621 · Neoplasias del tracto digestivo",
+   "en": "umh621 · Neoplasms of the digestive tract",
+   "pt": "umh621 · Neoplasias do trato digestivo"
+  },
+  "desc": {
+   "es": "Ocho laboratorios del diagnóstico al comité de tumores (TNM, Siewert, biomarcadores, PCI, pieza quirúrgica, Lynch y supervivencia) y un espacio para preparar casos clínicos.",
+   "en": "Eight labs from diagnosis to the tumour board (TNM, Siewert, biomarkers, PCI, surgical specimen, Lynch and survival) and a space to prepare clinical cases.",
+   "pt": "Oito laboratórios do diagnóstico à reunião de grupo oncológico (TNM, Siewert, biomarcadores, PCI, peça cirúrgica, Lynch e sobrevivência) e um espaço para preparar casos clínicos."
+  }
+ },
+ "4392": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh4392/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh4392",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh4392 · Patología del suelo pélvico",
+   "en": "umh4392 · Pelvic floor disorders",
+   "pt": "umh4392 · Patologia do pavimento pélvico"
+  },
+  "desc": {
+   "es": "Ocho laboratorios (Wexner, incontinencia, Roma IV, manometría, prolapso, POP-Q, resultados y curva de aprendizaje), casos clínicos y simulacro de test.",
+   "en": "Eight labs (Wexner, incontinence, Rome IV, manometry, prolapse, POP-Q, outcomes and learning curve), clinical cases and a mock test.",
+   "pt": "Oito laboratórios (Wexner, incontinência, Roma IV, manometria, prolapso, POP-Q, resultados e curva de aprendizagem), casos clínicos e simulado de teste."
+  }
+ },
+ "8273": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh8273/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh8273",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh8273 · Prehabilitación, anestesia y preparación perioperatoria",
+   "en": "umh8273 · Prehabilitation, anaesthesia and perioperative preparation",
+   "pt": "umh8273 · Pré-habilitação, anestesia e preparação perioperatória"
+  },
+  "desc": {
+   "es": "Ocho laboratorios perioperatorios (marcha de 6 minutos, anemia, NRS-2002, ayuno, Apfel, fluidos, morfina y CCI), constructor de la ruta ERAS, casos clínicos y test.",
+   "en": "Eight perioperative labs (six-minute walk, anaemia, NRS-2002, fasting, Apfel, fluids, morphine and CCI), an ERAS pathway builder, clinical cases and a test.",
+   "pt": "Oito laboratórios perioperatórios (marcha de 6 minutos, anemia, NRS-2002, jejum, Apfel, fluidos, morfina e CCI), construtor da via ERAS, casos clínicos e teste."
+  }
+ },
+ "8787": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/8787/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/8787",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh8787 · Neoplasias endocrinas y de la mama",
+   "en": "umh8787 · Endocrine and breast neoplasms",
+   "pt": "umh8787 · Neoplasias endócrinas e da mama"
+  },
+  "desc": {
+   "es": "Ocho laboratorios (TI-RADS, Bethesda, hiperparatiroidismo, MEN y VHL, tumores neuroendocrinos, suprarrenal, BI-RADS y subtipos de mama), foro y tareas y simulacro de test.",
+   "en": "Eight labs (TI-RADS, Bethesda, hyperparathyroidism, MEN and VHL, neuroendocrine tumours, adrenal, BI-RADS and breast subtypes), forum and tasks and a mock test.",
+   "pt": "Oito laboratórios (TI-RADS, Bethesda, hiperparatiroidismo, MEN e VHL, tumores neuroendócrinos, suprarrenal, BI-RADS e subtipos da mama), fórum e tarefas e simulado de teste."
+  }
+ }
 }
