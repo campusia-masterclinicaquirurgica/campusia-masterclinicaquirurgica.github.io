@@ -168,5 +168,56 @@
    "en": "Eight labs (preterm, fetal growth, pre-eclampsia, NNT, semen analysis, Bologna, ESHRE/ESGE and Pearl index), four clinical cases and a test.",
    "pt": "Oito laboratórios (pré-termo, crescimento fetal, pré-eclâmpsia, NNT, espermograma, Bolonha, ESHRE/ESGE e índice de Pearl), quatro casos clínicos e um teste."
   }
+ },
+ "8788": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh8788/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh8788",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh8788 · Neoplasias hepatobiliopancreáticas",
+   "en": "umh8788 · Hepatobiliary and pancreatic neoplasms",
+   "pt": "umh8788 · Neoplasias hepatobiliopancreáticas"
+  },
+  "desc": {
+   "es": "Ocho laboratorios (Child-Pugh y MELD, BCLC, Milán, remanente hepático, Fong, resecabilidad pancreática, NMPI y Bismuth), cuatro casos clínicos y un test.",
+   "en": "Eight labs (Child-Pugh and MELD, BCLC, Milan, liver remnant, Fong, pancreatic resectability, IPMN and Bismuth), four clinical cases and a test.",
+   "pt": "Oito laboratórios (Child-Pugh e MELD, BCLC, Milão, remanescente hepático, Fong, ressecabilidade pancreática, NMPI e Bismuth), quatro casos clínicos e um teste."
+  }
+ },
+ "8107": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh8107/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh8107",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh8107 · Oftalmología I",
+   "en": "umh8107 · Ophthalmology I",
+   "pt": "umh8107 · Oftalmologia I"
+  },
+  "desc": {
+   "es": "Ocho laboratorios de cirugía refractiva corneal (refracción, vértice, queratometría, ablación, ectasia, queratocono, crosslinking y resultados), cuatro casos clínicos y un test.",
+   "en": "Eight labs on corneal refractive surgery (refraction, vertex, keratometry, ablation, ectasia, keratoconus, crosslinking and outcomes), four clinical cases and a test.",
+   "pt": "Oito laboratórios de cirurgia refrativa corneana (refração, vértice, queratometria, ablação, ectasia, queratocone, crosslinking e resultados), quatro casos clínicos e um teste."
+  }
+ },
+ "8108": {
+  "url": "https://campusia-masterclinicaquirurgica.github.io/umh8108/",
+  "repo": "https://github.com/campusia-masterclinicaquirurgica/umh8108",
+  "doi": "",
+  "version": "0.9.0",
+  "anio": 2026,
+  "titulo": {
+   "es": "umh8108 · Oftalmología II",
+   "en": "umh8108 · Ophthalmology II",
+   "pt": "umh8108 · Oftalmologia II"
+  },
+  "desc": {
+   "es": "Ocho laboratorios de cirugía del cristalino (lente intraocular, astigmatismo, tórica, profilaxis, catarata, resultados, endotelio y logMAR), cuatro casos clínicos y un test.",
+   "en": "Eight labs on lens surgery (intraocular lens, astigmatism, toric, prophylaxis, cataract, outcomes, endothelium and logMAR), four clinical cases and a test.",
+   "pt": "Oito laboratórios de cirurgia do cristalino (lente intraocular, astigmatismo, tórica, profilaxia, catarata, resultados, endotélio e logMAR), quatro casos clínicos e um teste."
+  }
  }
 }
